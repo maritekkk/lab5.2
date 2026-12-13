@@ -1,0 +1,15 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "lab5.2_test\\x64\\Debug\\lab5.2_test.obj",
+            "outputs": [
+                "lab5.2_test\\x64\\Debug\\lab5.2_test.cpp.obj.dt.module.json",
+                "lab5.2_test\\x64\\Debug\\lab5.2_test.cpp.obj.dt.d.json",
+                "lab5.2_test\\x64\\Debug\\lab5.2_test.pch"
+            ],
+            "requires": []
+        }
+    ]
+}
